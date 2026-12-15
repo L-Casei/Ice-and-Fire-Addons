@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Copy and verify source files
         shell: bash
         run: |
@@ -40,4 +43,5 @@ jobs:
           git add gfx/interface/illustrations/loading_screens gui/preload/frontend_loadingscreen.gui localization/replace/english/load_tips/load_tips_l_english.yml
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Import and verify optional loading screen assets"
+          git pull --rebase origin main
           git push origin HEAD:main
