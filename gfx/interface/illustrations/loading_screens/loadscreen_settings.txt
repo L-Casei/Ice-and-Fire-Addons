@@ -1,0 +1,13 @@
+segrellion_duel_loading_screen_4k = {}
+segrellion_euron_greyjoy_loading_screen = {}
+segrellion_golden_dragon_city_loading_screen = {}
+segrellion_icebringer_loading_screen = {}
+segrellion_lord_arryn = {}
+segrellion_mounted_duel_loading_screen = {}
+segrellion_royal_council_loading_screen = {}
+segrellion_skagos_coast_loading_screen = {}
+segrellion_stag_and_dragon_loading_screen = {}
+segrellion_tristan_vladwyn_loading_screen = {}
+segrellion_valor_loading_screen = {}
+segrellion_winter_forest_loading_screen = {}
+segrellion_winter_rider_loading_screen = {}
